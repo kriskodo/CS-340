@@ -1,203 +1,107 @@
 # CS-340 Study Schedule
 
-Pace: ~2 lectures/week over 9 weeks. Each week has reading, lectures, and project checkpoints. Reading mapping uses Kurose & Ross **8th edition** section numbers (7th-edition numbers differ slightly but cover the same content).
+Pace: ~2 milestones/week over 9 weeks. Each milestone = 1 lecture and bundles **read → watch → project**. Work each milestone's files in order: `read.md`, then `watch.md`, then `project.md`. Reading section numbers map to Kurose & Ross **8th edition**.
 
 > **Tip:** read the textbook section *before* watching the lecture. Tarzia's lectures move fast and assume you've seen the book material once.
 
----
-
-## Week 1 — Foundations & Layering
-
-**Read (K&R Ch. 1):**
-- [ ] §1.1 What Is the Internet?
-- [ ] §1.2 The Network Edge
-- [ ] §1.3 The Network Core
-- [ ] §1.4 Delay, Loss, and Throughput in Packet-Switched Networks
-- [ ] §1.5 Protocol Layers and Their Service Models
-- [ ] §1.6 Networks Under Attack (skim)
-- [ ] §1.7 History (skim)
-
-**Watch:**
-- [ ] Lecture 1 — Introduction → `lectures/01-introduction.md`
-- [ ] Lecture 2 — The Internet Core and Layering → `lectures/02-internet-core-layering.md`
-
-**Project:** none yet — set up dev environment (Python 3, a Linux/macOS shell, `curl`, `nmap`, `openssl`).
-
-**Checkpoint:** can you explain the 5-layer model and compute end-to-end delay from propagation + transmission + queuing + processing?
+All milestone files live in `progress/NN-<topic>/`.
 
 ---
 
-## Week 2 — Application Layer (HTTP, DNS)
+## Milestone progress
 
-**Read (K&R Ch. 2):**
-- [ ] §2.1 Principles of Network Applications
-- [ ] §2.2 The Web and HTTP
-- [ ] §2.3 Electronic Mail (skim)
-- [ ] §2.4 DNS — The Internet's Directory Service
-- [ ] §2.5 Peer-to-Peer Applications (skim)
-- [ ] §2.7 Socket Programming
+- [ ] **01 — Introduction** → `progress/01-introduction/`
+  - [ ] `read.md` (K&R §1.1, §1.2)
+  - [ ] `watch.md` (Lecture 1)
+  - [ ] `project.md` (env setup)
 
-**Watch:**
-- [ ] Lecture 3 — Application-layer Protocols, HTTP → `lectures/03-http.md`
-- [ ] Lecture 4 — Domain Name Service → `lectures/04-dns.md`
+- [ ] **02 — Internet Core and Layering** → `progress/02-internet-core-layering/`
+  - [ ] `read.md` (K&R §1.3–§1.5 + §1.6/§1.7 skim)
+  - [ ] `watch.md` (Lecture 2) — *checkpoint: 5-layer model + end-to-end delay*
+  - [ ] `project.md` (still setup)
 
-**Project:**
-- [ ] Start **Project 1: HTTP Client & Web Server** → `projects/01-http-client-server.md`
+- [ ] **03 — HTTP** → `progress/03-http/`
+  - [ ] `read.md` (K&R §2.1, §2.2, §2.7)
+  - [ ] `watch.md` (Lecture 3)
+  - [ ] `project.md` (start Project 1 — HTTP client)
 
-**Checkpoint:** trace a full HTTP/1.1 GET, including DNS resolution, TCP handshake, request, and response headers.
+- [ ] **04 — DNS** → `progress/04-dns/`
+  - [ ] `read.md` (K&R §2.4)
+  - [ ] `watch.md` (Lecture 4) — *checkpoint: full HTTP GET trace*
+  - [ ] `project.md` (Project 1 — single-connection server)
 
----
+- [ ] **05 — Reliable Transport** → `progress/05-reliable-transport/`
+  - [ ] `read.md` (K&R §3.1–§3.4)
+  - [ ] `watch.md` (Lecture 5)
+  - [ ] `project.md` (finish Project 1; start Project 2)
 
-## Week 3 — Transport Layer Pt. 1 (Reliable Delivery, TCP)
+- [ ] **06 — TCP** → `progress/06-tcp/`
+  - [ ] `read.md` (K&R §3.5)
+  - [ ] `watch.md` (Lecture 6) — *checkpoint: rdt 3.0 FSM + 3-way handshake*
+  - [ ] `project.md` (Project 2 — pipelining)
 
-**Read (K&R Ch. 3):**
-- [ ] §3.1 Introduction and Transport-Layer Services
-- [ ] §3.2 Multiplexing and Demultiplexing
-- [ ] §3.3 Connectionless Transport — UDP
-- [ ] §3.4 Principles of Reliable Data Transfer (rdt 1.0 → 3.0, GBN, SR)
-- [ ] §3.5 Connection-Oriented Transport — TCP
+- [ ] **07 — TCP Congestion Control** → `progress/07-tcp-congestion-control/`
+  - [ ] `read.md` (K&R §3.6, §3.7)
+  - [ ] `watch.md` (Lecture 7)
+  - [ ] `project.md` (Project 2 — GBN/SR polish)
 
-**Watch:**
-- [ ] Lecture 5 — Reliable Transport → `lectures/05-reliable-transport.md`
-- [ ] Lecture 6 — TCP → `lectures/06-tcp.md`
+- [ ] **08 — IPv4 Addressing** → `progress/08-ipv4-addressing/`
+  - [ ] `read.md` (K&R §4.1, §4.3.1–§4.3.3)
+  - [ ] `watch.md` (Lecture 8) — *checkpoint: cwnd diagram + subnet math*
+  - [ ] `project.md` (Project 2 — FIN handshake)
 
-**Project:**
-- [ ] Finish **Project 1** (multi-connection web server with `select`).
-- [ ] Start **Project 2: Reliable Transport over UDP** → `projects/02-reliable-transport.md`
+- [ ] **09 — NAT and IPv6** → `progress/09-nat-ipv6/`
+  - [ ] `read.md` (K&R §4.3.4, §4.3.5)
+  - [ ] `watch.md` (Lecture 9)
+  - [ ] `project.md` (finish Project 2; start Project 3)
 
-**Checkpoint:** sketch the rdt 3.0 sender/receiver state machines from memory. Explain why TCP needs a three-way (not two-way) handshake.
+- [ ] **10 — Router & Routing Algorithms** → `progress/10-router-routing/`
+  - [ ] `read.md` (K&R §4.2, §5.1, §5.2)
+  - [ ] `watch.md` (Lecture 10) — *checkpoint: hand-run Dijkstra + Bellman-Ford*
+  - [ ] `project.md` (Project 3 — DV continued)
 
----
+- [ ] **11 — BGP** → `progress/11-bgp/`
+  - [ ] `read.md` (K&R §5.3, §5.4, §5.6)
+  - [ ] `watch.md` (Lecture 11) — *checkpoint: why path-vector; iBGP vs. eBGP*
+  - [ ] `project.md` (Project 3 — link-state)
 
-## Week 4 — Transport Layer Pt. 2 & IP Addressing
+- [ ] **12 — Broadcast** → `progress/12-broadcast/`
+  - [ ] `read.md` (K&R §4.7 / §6.4 STP)
+  - [ ] `watch.md` (Lecture 12)
+  - [ ] `project.md` (Project 3 — convergence tests)
 
-**Read:**
-- [ ] K&R §3.6 Principles of Congestion Control
-- [ ] K&R §3.7 TCP Congestion Control (slow start, AIMD, Reno, CUBIC)
-- [ ] K&R §4.1 Network-Layer Overview
-- [ ] K&R §4.3.1–4.3.3 IPv4 datagram, addressing, CIDR, subnetting, DHCP
+- [ ] **13 — Medium Access Control** → `progress/13-mac/`
+  - [ ] `read.md` (K&R §6.1–§6.3)
+  - [ ] `watch.md` (Lecture 13)
+  - [ ] `project.md` (finish Project 3)
 
-**Watch:**
-- [ ] Lecture 7 — TCP Congestion Control → `lectures/07-tcp-congestion-control.md`
-- [ ] Lecture 8 — IPv4 Addressing → `lectures/08-ipv4-addressing.md`
+- [ ] **14 — Ethernet** → `progress/14-ethernet/`
+  - [ ] `read.md` (K&R §6.4, §6.5)
+  - [ ] `watch.md` (Lecture 14) — *checkpoint: ARP trace + CSMA/CD efficiency*
+  - [ ] `project.md` (buffer / Project 4 prep)
 
-**Project:**
-- [ ] Continue **Project 2** (stop-and-wait → pipelined GBN/SR).
+- [ ] **15 — Encryption and Anonymity** → `progress/15-encryption-anonymity/`
+  - [ ] `read.md` (K&R §8.1–§8.3)
+  - [ ] `watch.md` (Lecture 15)
+  - [ ] `project.md` (start Project 4)
 
-**Checkpoint:** draw the TCP congestion-window curve through slow start, congestion avoidance, 3-dup-ACK fast retransmit, and timeout. Given `10.0.0.0/22`, list usable subnets.
+- [ ] **16 — Authentication** → `progress/16-authentication/`
+  - [ ] `read.md` (K&R §8.4, §8.6 + §8.5/§8.8 skim)
+  - [ ] `watch.md` (Lecture 16) — *checkpoint: full TLS 1.2 handshake*
+  - [ ] `project.md` (Project 4 — TLS probing)
 
----
+- [ ] **17 — Mobility** → `progress/17-mobility/`
+  - [ ] `read.md` (K&R §7.1–§7.3, §7.5, §7.6)
+  - [ ] `watch.md` (Lecture 17)
+  - [ ] `project.md` (Project 4 — RTT + geolocation)
 
-## Week 5 — Network Layer (NAT, IPv6, Routers, Routing)
-
-**Read:**
-- [ ] K&R §4.3.4 NAT
-- [ ] K&R §4.3.5 IPv6
-- [ ] K&R §4.2 What's Inside a Router
-- [ ] K&R §5.2 Routing Algorithms — Link-State (Dijkstra) and Distance-Vector (Bellman-Ford)
-
-**Watch:**
-- [ ] Lecture 9 — NAT and IPv6 → `lectures/09-nat-ipv6.md`
-- [ ] Lecture 10 — Router Internals & Routing Algorithms → `lectures/10-router-routing.md`
-
-**Project:**
-- [ ] Finish **Project 2** (FIN handshake, performance optimizations).
-- [ ] Start **Project 3: Routing Lab** → `projects/03-routing-lab.md`
-
-**Checkpoint:** run Dijkstra and Bellman-Ford by hand on a 5-node graph. Explain how NAT breaks the end-to-end principle.
-
----
-
-## Week 6 — Routing in Practice (BGP, Broadcast/Multicast)
-
-**Read:**
-- [ ] K&R §5.3 Intra-AS Routing in the Internet — OSPF
-- [ ] K&R §5.4 Routing Among ISPs — BGP
-- [ ] K&R §5.6 ICMP
-- [ ] K&R §4.7 / §5.x Broadcast and Multicast routing (covered in 7th ed Ch. 4.7)
-
-**Watch:**
-- [ ] Lecture 11 — BGP Routing → `lectures/11-bgp.md`
-- [ ] Lecture 12 — Broadcast → `lectures/12-broadcast.md`
-
-**Project:**
-- [ ] Implement distance-vector portion of **Project 3**.
-
-**Checkpoint:** explain why BGP is policy-based (path-vector) rather than shortest-path. Distinguish iBGP from eBGP.
+- [ ] **18 — QUIC and Course Review** → `progress/18-quic-review/`
+  - [ ] `read.md` (K&R §3.8 + chapter skim)
+  - [ ] `watch.md` (Lecture 18) — *final checkpoint: QUIC vs. TCP+TLS; cold quiz across course*
+  - [ ] `project.md` (finish Project 4)
 
 ---
 
-## Week 7 — Link Layer (MAC, Ethernet)
+## Course done
 
-**Read (K&R Ch. 6):**
-- [ ] §6.1 Introduction and Services
-- [ ] §6.2 Error Detection and Correction (parity, checksum, CRC)
-- [ ] §6.3 Multiple Access Links and Protocols (channel partitioning, random access, taking-turns)
-- [ ] §6.4 Switched LANs — addressing, ARP, Ethernet, switches, VLANs
-- [ ] §6.5 Link Virtualization — MPLS (skim)
-
-**Watch:**
-- [ ] Lecture 13 — Medium Access Control → `lectures/13-mac.md`
-- [ ] Lecture 14 — Ethernet → `lectures/14-ethernet.md`
-
-**Project:**
-- [ ] Finish **Project 3** (link-state algorithm, full convergence).
-
-**Checkpoint:** trace an ARP request/reply on a switched LAN. Compute CSMA/CD efficiency.
-
----
-
-## Week 8 — Security
-
-**Read (K&R Ch. 8):**
-- [ ] §8.1 What Is Network Security?
-- [ ] §8.2 Principles of Cryptography (symmetric, asymmetric, hashes, HMAC)
-- [ ] §8.3 Message Integrity and Digital Signatures
-- [ ] §8.4 End-Point Authentication (nonce, Needham-Schroeder ideas)
-- [ ] §8.5 Securing E-Mail (skim)
-- [ ] §8.6 Securing TCP Connections — TLS
-- [ ] §8.8 Operational Security — firewalls and IDS (skim)
-
-**Watch:**
-- [ ] Lecture 15 — Encryption and Anonymity → `lectures/15-encryption-anonymity.md`
-- [ ] Lecture 16 — Authentication → `lectures/16-authentication.md`
-
-**Project:**
-- [ ] Start **Project 4: Network Security Scanner** → `projects/04-security-scanner.md`
-
-**Checkpoint:** walk through a full TLS 1.2 handshake. Explain why nonces prevent replay attacks.
-
----
-
-## Week 9 — Wireless, Mobility, Wrap-Up
-
-**Read (K&R Ch. 7):**
-- [ ] §7.1 Introduction
-- [ ] §7.2 Wireless Links and Network Characteristics
-- [ ] §7.3 WiFi — 802.11
-- [ ] §7.4 Cellular Internet Access (skim)
-- [ ] §7.5 Mobility Management — Principles
-- [ ] §7.6 Mobile IP / mobility in cellular networks (skim)
-
-**Watch:**
-- [ ] Lecture 17 — Mobility → `lectures/17-mobility.md`
-- [ ] Lecture 18 — QUIC and Course Review → `lectures/18-quic-review.md`
-
-**Project:**
-- [ ] Finish **Project 4** (full report with TLS, IPv6, geolocation).
-
-**Final checkpoint:** explain QUIC's advantages over TCP+TLS. Re-read your Week 1 notes — does everything click now?
-
----
-
-## Summary Progress Bar
-
-- [ ] Week 1 done
-- [ ] Week 2 done
-- [ ] Week 3 done
-- [ ] Week 4 done
-- [ ] Week 5 done
-- [ ] Week 6 done
-- [ ] Week 7 done
-- [ ] Week 8 done
-- [ ] Week 9 done — course complete
+- [ ] All 18 milestones complete

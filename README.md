@@ -16,18 +16,21 @@ Self-study workspace for Northwestern's CS-340, taught by Steve Tarzia. All cour
 
 ## How to Use This Repo
 
-1. Open `SCHEDULE.md` and follow it week by week. Each week has three checkpoints: **Read**, **Watch**, **Project**.
-2. Take notes in the matching files under `lectures/`, `readings/`, and `projects/`. Each file is pre-stubbed with the relevant links.
-3. Tick the boxes in `SCHEDULE.md` as you finish each item — that is your progress tracker.
-4. The pace assumes ~2 lectures per week and a 9-week quarter (Tarzia teaches the course in 18 lectures). Adjust to taste.
+1. Open `SCHEDULE.md`. Work through 18 milestones in order. Each milestone bundles **read → watch → project** for one lecture.
+2. For each milestone, open `progress/NN-<topic>/` and work the three files in order: `read.md`, then `watch.md`, then `project.md`.
+3. Tick the boxes in `SCHEDULE.md` as you finish each step — that is your progress tracker.
+4. Pace assumes ~2 milestones per week over 9 weeks (Tarzia teaches the course in 18 lectures). Adjust to taste.
 
 ## Folder Layout
 
 ```
 CS-340/
 ├── README.md            # this file
-├── SCHEDULE.md          # week-by-week plan, checkpoints
-├── lectures/            # one note file per lecture (18 total)
-├── projects/            # one note file per project (4 total)
-└── readings/            # one note file per textbook chapter (1-8)
+├── SCHEDULE.md          # 18 milestones, checkpoints
+├── book/                # textbook PDF
+└── progress/            # one folder per milestone
+    └── NN-<topic>/
+        ├── read.md      # K&R sections + notes
+        ├── watch.md     # lecture + self-check
+        └── project.md   # project slice for this milestone
 ```
