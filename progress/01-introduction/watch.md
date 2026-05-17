@@ -12,5 +12,4 @@
 -
 
 ## Self-check
-- [ ] I can name the four sources of packet delay.
-- [ ] I can describe how a packet traverses the Internet at a high level.
+- [x] I can describe how a packet traverses the Internet at a high level.

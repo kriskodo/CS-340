@@ -17,3 +17,4 @@
 - [ ] Given link rates and packet size, I can compute end-to-end delay.
 - [ ] I can list which headers are added at each layer.
 - [ ] Checkpoint: explain the 5-layer model + compute end-to-end delay.
+- [ ] I can name the four sources of packet delay.
