@@ -1,6 +1,6 @@
 import sys
 
-from client import CurlClient
+from client.client import CurlClient
 
 
 def main(raw_url: str):
@@ -23,6 +23,6 @@ def main(raw_url: str):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("Usage: python http-client.py <url>", file=sys.stderr)
+        print("Usage: python -m client.http_client <url>", file=sys.stderr)
         sys.exit(1)
     main(sys.argv[1])

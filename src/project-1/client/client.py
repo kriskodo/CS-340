@@ -3,8 +3,8 @@ import sys
 from dataclasses import dataclass
 from urllib.parse import urlparse
 
-from request import Request
-from response import Response
+from lib.request import Request
+from lib.response import Response
 
 
 @dataclass
