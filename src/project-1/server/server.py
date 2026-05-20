@@ -11,18 +11,18 @@ BASE = Path(__file__).resolve().parent
 def resolve_target(path: str) -> tuple[int, str, bytes, str]:
     """Return (status, reason, body)."""
     filename = path.lstrip("/") or "index.html"
-    target = (BASE / filename).resolve()
+    file_at_path = (BASE / filename).resolve()
 
-    if not target.is_relative_to(BASE):
+    if not file_at_path.is_relative_to(BASE):
         return 404, "Not Found", b"<h1>404</h1>", "text/html"
 
-    if target.suffix not in (".htm", ".html"):
+    if file_at_path.suffix not in (".htm", ".html"):
         return 403, "Forbidden", b"<h1>403</h1>", "text/html"
 
-    if not target.is_file():
+    if not file_at_path.is_file():
         return 404, "Not Found", b"<h1>404</h1>", "text/html"
 
-    return 200, "OK", target.read_bytes(), "text/html"
+    return 200, "OK", file_at_path.read_bytes(), "text/html"
 
 
 def handle_connection(conn: socket.socket):

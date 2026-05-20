@@ -11,14 +11,14 @@ All milestone files live in `progress/NN-<topic>/`.
 ## Milestone progress
 
 - [ ] **01 — Introduction** → `progress/01-introduction/`
-  - [ ] `read.md` (K&R §1.1, §1.2)
-  - [ ] `watch.md` (Lecture 1)
-  - [ ] `project.md` (env setup)
+  - [x] `read.md` (K&R §1.1, §1.2)
+  - [x] `watch.md` (Lecture 1)
+  - [x] `project.md` (env setup)
 
 - [ ] **02 — Internet Core and Layering** → `progress/02-internet-core-layering/`
   - [ ] `read.md` (K&R §1.3–§1.5 + §1.6/§1.7 skim)
   - [ ] `watch.md` (Lecture 2) — *checkpoint: 5-layer model + end-to-end delay*
-  - [ ] `project.md` (still setup)
+  - [x] `project.md` (still setup)
 
 - [ ] **03 — HTTP** → `progress/03-http/`
   - [ ] `read.md` (K&R §2.1, §2.2, §2.7)
