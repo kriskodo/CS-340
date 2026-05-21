@@ -43,4 +43,15 @@ class CurlClient:
             )
             sock.sendall(req.to_bytes())
 
-            return Response.receive(sock)
+            chunks: list[bytes] = []
+
+            while True:
+                data = sock.recv(4096)
+
+                if not data:
+                    break
+                chunks.append(data)
+
+            raw = b"".join(chunks)
+
+            return Response.from_bytes(raw)

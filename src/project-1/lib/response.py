@@ -1,4 +1,3 @@
-import socket
 from dataclasses import dataclass, field
 
 
@@ -31,18 +30,3 @@ class Response:
             key, value = line.split(": ", 1)
             headers[key.lower()] = value
         return cls(int(status), reason, version, headers, body)
-
-    @classmethod
-    def receive(cls, socket: socket.socket):
-        chunks: list[bytes] = []
-
-        while True:
-            data = socket.recv(4096)
-
-            if not data:
-                break
-            chunks.append(data)
-
-        raw = b"".join(chunks)
-
-        return Response.from_bytes(raw)
