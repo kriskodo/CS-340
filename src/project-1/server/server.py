@@ -26,7 +26,7 @@ def resolve_target(path: str) -> tuple[int, str, bytes, str]:
 
 
 def handle_connection(conn: socket.socket):
-    """supports only GET only for now"""
+    """supports only GETfor now"""
     buffer = bytearray()
     while b"\r\n\r\n" not in buffer:
         chunk = conn.recv(4096)
