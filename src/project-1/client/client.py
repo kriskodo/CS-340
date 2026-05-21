@@ -43,15 +43,13 @@ class CurlClient:
             )
             sock.sendall(req.to_bytes())
 
-            chunks: list[bytes] = []
+            buffer = bytearray()
 
             while True:
-                data = sock.recv(4096)
+                chunk = sock.recv(4096)
 
-                if not data:
+                if not chunk:
                     break
-                chunks.append(data)
+                buffer.extend(chunk)
 
-            raw = b"".join(chunks)
-
-            return Response.from_bytes(raw)
+            return Response.from_bytes(buffer)
